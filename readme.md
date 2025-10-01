@@ -32,7 +32,7 @@ A web app that instantly transforms any input sentence into multiple string form
 
 ## 🌐 Demo and Preview
 
-🔗 **Live Demo**: [Click Here](#)  
+🔗 **Live Demo**: [Click Here](https://string-transformers-javascript.netlify.app/)  
 
 📷 **Preview Screenshot**:  
 ![Preview](./assests/project-demo.png)
